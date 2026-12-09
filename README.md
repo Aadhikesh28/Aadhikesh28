@@ -2,7 +2,7 @@
 <h3 align="center">I build things that solve real problems — then I ship them.</h3>
 
 <p align="center">
-  📍 Coimbatore, India &nbsp;|&nbsp; 🎓 B.E. CSE @ Sri Ramakrishna Engineering College (Class of 2029)
+  📍 Coimbatore, India &nbsp;|&nbsp; 🎓 B.Tech IT @ Sri Ramakrishna Engineering College (Class of 2029)
 </p>
 
 <p align="center">
